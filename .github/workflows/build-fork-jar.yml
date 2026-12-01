@@ -27,7 +27,7 @@ jobs:
           git config --global user.email "ci@example.com"
 
       - name: Patches anwenden
-        run: ./gradlew applyAllPatches --stacktrace
+        run: ./gradlew applyPatches --stacktrace
 
       - name: OFEM-Hook einfuegen (idempotent)
         run: python3 tools/apply-ofem-hook.py
