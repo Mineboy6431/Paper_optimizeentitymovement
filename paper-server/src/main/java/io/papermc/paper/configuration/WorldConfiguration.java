@@ -508,6 +508,7 @@ public class WorldConfiguration extends ConfigurationPart {
         @RequiresSpigotInitialization(MaxEntityCollisionsInitializer.class)
         public int maxEntityCollisions = 8;
         public boolean allowPlayerCrammingDamage = false;
+        public boolean optimizedFastEntityMovement = false; // OFEM (from Carpet TIS Addition)
     }
 
     public Chunks chunks;
